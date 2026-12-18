@@ -8,6 +8,8 @@ An end-to-end portfolio project exploring digital acquisition, funnel conversion
 
 These charts are generated from the committed synthetic dataset and are embedded below.
 
+**Interactive dashboard:** [Open the project dashboard](https://syedmohammedsaad.github.io/Marketing-Funnel-AB-Testing/) (enable GitHub Pages for this repository to publish `index.html`). **Streamlit dashboard:** run `streamlit run app.py` locally or deploy `app.py` through Streamlit Community Cloud.
+
 ![Observed funnel volumes](visuals/funnel-overview.svg)
 ![Observed channel ROAS](visuals/channel-performance.svg)
 ![Observed A/B purchase conversion](visuals/ab-test.svg)
@@ -97,3 +99,12 @@ The app is structured for Streamlit Community Cloud. After pushing this reposito
 - Add automated data-quality tests.
 - Add a written executive summary with recommendations derived from a verified run.
 - Replace synthetic data only when a lawful, documented public dataset is selected.
+
+
+## Project metadata
+
+**Suggested GitHub description:** End-to-end marketing funnel and A/B testing analytics using Python, SQL, statistical testing and interactive dashboards. Analyze conversion rates, acquisition channels, campaign performance and ROAS.
+
+**Suggested GitHub topics:** `marketing-analytics`, `marketing-funnel`, `ab-testing`, `conversion-rate-optimization`, `python`, `pandas`, `scipy`, `sql`, `streamlit`, `plotly`, `data-analytics`, `business-intelligence`, `data-visualization`, `campaign-analysis`, `roas`.
+
+**GitHub Pages URL after enabling Pages:** https://syedmohammedsaad.github.io/Marketing-Funnel-AB-Testing/
